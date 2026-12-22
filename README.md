@@ -1,3 +1,21 @@
+# OpenWrt for the DASAN H660GM-A
+
+Our firmware and Cortex web UI for the DASAN H660GM-A (EcoNet EN7528), Airtel
+and retail units. **It has not been started on a real router yet.** Fibre and
+the phone port do not work.
+
+- [What works, install, going back to the vendor firmware](notes/h660gm-a.md)
+- Build: `DEVICE=dasan_h660gm-a ci/build.sh`
+
+This repository is a copy of
+[g2425g-openwrt](https://github.com/dtechterminal/g2425g-openwrt), the Nokia
+G-2425G port it is built from.
+
+> **Everything below is about the Nokia G-2425G. Do not use its install
+> commands or images on a DASAN router.**
+
+---
+
 # OpenWrt for the Nokia G-2425G
 
 [![Latest release](https://img.shields.io/github/v/release/dtechterminal/g2425g-openwrt?include_prereleases&sort=semver)](https://github.com/dtechterminal/g2425g-openwrt/releases/latest)

@@ -1,0 +1,9 @@
+# DASAN H660GM-A: on top of configs/g2425g-test.diffconfig, minus the
+# packages of device.sh DROP_PACKAGES. ci/build.sh merges them.
+CONFIG_TARGET_econet_en7528_DEVICE_dasan_h660gm-a-airtel=y
+# OpenWrt's usual address, which these units also use with their own firmware
+CONFIG_TARGET_PREINIT_IP="192.168.1.1"
+# the USB port hangs off an xHCI controller; usbport drives the retail
+# unit's USB LED
+CONFIG_PACKAGE_kmod-usb3=y
+CONFIG_PACKAGE_kmod-usb-ledtrig-usbport=y
