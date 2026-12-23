@@ -2,7 +2,7 @@
 
 Our firmware (the Cortex web UI and services) on the DASAN H660GM-A, a fibre
 box with the same EcoNet EN7528 chip as the Nokia G-2425G. OpenWrt supports
-the board itself; `configs/devices/dasan_h660gm-a/` is what this repository
+the board itself; `device/` is what this repository
 adds. **Not yet tested on a router.**
 
 ## Which image
@@ -32,10 +32,9 @@ different places.
 
 ## Build
 
-    DEVICE=dasan_h660gm-a OPENWRT_DIR=<a tree of its own> DIST=dist-h660gm-a ci/build.sh
+    ./build.sh
 
-One build makes both images. Use a tree of its own: `bin/` and `files/`
-belong to one device at a time.
+One build makes both images, in `dist/`. See the README.
 
 ## Install (from the vendor firmware)
 
