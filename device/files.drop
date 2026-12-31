@@ -16,3 +16,18 @@ lib/g2425g/wifi-cal.sh
 lib/preinit/82_g2425g_wifi_cal
 # reads the country's home from g2425g-voice, which is not in this image
 etc/uci-defaults/94-g2425g-country
+# App storage on the Nokia's 110 MB "data" partition: we don't know this
+# board's partition map, and writing to the wrong one would damage it
+etc/init.d/g2425g-apps
+etc/rc.d/S01g2425g-apps
+usr/sbin/g2425g-apps
+lib/upgrade/g2425g-apps.sh
+# Saved logs on the Nokia's 12 MB "log" partition: same reason, and the
+# log feature deletes the stock firmware's old logs on its first start
+etc/init.d/g2425g-logs
+etc/rc.d/K89g2425g-logs
+etc/rc.d/S99g2425g-logs
+usr/sbin/g2425g-logs
+etc/uci-defaults/97-g2425g-logs
+# Shared by apps and logs; both are off, so it has no use here
+lib/g2425g/stock-volume.sh

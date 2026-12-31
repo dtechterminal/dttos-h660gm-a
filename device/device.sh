@@ -16,8 +16,9 @@ PROFILES="dasan_h660gm-a-airtel dasan_h660gm-a-generic"
 # - the fibre: this board's optics are an EN7571, not the G-2425G's UX3320,
 #   so our laser driver must never be on it;
 # - the phone port and everything on top of it (Asterisk, TR-069): the
-#   drivers need device-tree nodes and a SLIC nobody has mapped here.
-DROP_PACKAGES='(kmod-)?g2425g-(gpon|omci|onu|optics|pon|sif|fxs|voice|cwmp|ims|dxs)[a-z0-9-]*|(kmod-)?en75xx-[a-z0-9-]+|asterisk[a-z0-9-]*|easycwmp|lib(opencore-amr|vo-amr)[a-z]*'
+#   drivers need device-tree nodes and a SLIC nobody has mapped here;
+# - passthrough: needs fibre and voice, neither of which works here.
+DROP_PACKAGES='(kmod-)?g2425g-(gpon|omci|onu|optics|pon|sif|fxs|voice|cwmp|ims|dxs|passthrough)[a-z0-9-]*|(kmod-)?en75xx-[a-z0-9-]+|asterisk[a-z0-9-]*|easycwmp|lib(opencore-amr|vo-amr)[a-z]*'
 
 # The .trx: kernel in its own partition, UBI behind it. The vendor's
 # installer writes the file linearly, so it must fit the slot
