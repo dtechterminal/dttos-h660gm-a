@@ -14,8 +14,6 @@ etc/uci-defaults/99-g2425g-slotb-test
 # WiFi calibration: here the device tree reads it straight from "reservearea"
 lib/g2425g/wifi-cal.sh
 lib/preinit/82_g2425g_wifi_cal
-# reads the country's home from g2425g-voice, which is not in this image
-etc/uci-defaults/94-g2425g-country
 # App storage on the Nokia's 110 MB "data" partition: we don't know this
 # board's partition map, and writing to the wrong one would damage it
 etc/init.d/g2425g-apps
