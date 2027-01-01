@@ -1,9 +1,10 @@
 # DTTOS for the DASAN H660GM-A
 
 Firmware with the Cortex web UI for the DASAN H660GM-A (EcoNet EN7528),
-Airtel and retail units. **It has not been started on a real router yet.**
-Fibre and the phone port do not work.
+Airtel and retail units. **Tested on a router: it works.** Fibre and the phone
+port do not work.
 
+- Download: the [latest release](https://github.com/dtechterminal/dttos-h660gm-a/releases/latest)
 - [What works, how to install, going back to the vendor firmware](notes/h660gm-a.md)
 - Build it on a PC: `./build.sh`
 
