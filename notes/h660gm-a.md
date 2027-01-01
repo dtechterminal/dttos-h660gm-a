@@ -28,7 +28,7 @@ different places.
 | Phone port, SIP, TR-069 | **no**: the phone chip is not mapped here, and our phone service needs it |
 | Hardware NAT | off: it has not been tried on this board, and no hardware watchdog is set up here to recover it. Software offload is on |
 | Slot trial with automatic return | **no**: that is the Nokia boot record. See "Back to the vendor firmware" |
-| Updates from the UI | none are published; the updater looks only for this board's image |
+| Updates from the UI | from this repository's releases; the updater looks only for this board's image |
 
 ## Build
 
