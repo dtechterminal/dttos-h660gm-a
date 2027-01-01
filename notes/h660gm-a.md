@@ -3,7 +3,7 @@
 Our firmware (the Cortex web UI and services) on the DASAN H660GM-A, a fibre
 box with the same EcoNet EN7528 chip as the Nokia G-2425G. OpenWrt supports
 the board itself; `device/` is what this repository
-adds. **Not yet tested on a router.**
+adds. **Tested on a router: it works** (v2027.1.1).
 
 ## Which image
 
