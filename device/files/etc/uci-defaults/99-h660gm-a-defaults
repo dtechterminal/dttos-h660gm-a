@@ -1,7 +1,7 @@
 #!/bin/sh
 # DASAN H660GM-A first-boot defaults. The LAN stays as OpenWrt sets it
-# (192.168.1.1, DHCP server on, SSH on :22; root has no password until the
-# setup page sets one). WiFi is configured but off until then, so no open
+# apart from its address (98_h660gm-a-lan): DHCP server on, SSH on :22; root has
+# no password until the setup page sets one. WiFi is configured but off until then, so no open
 # network is broadcast.
 #
 # Once only: uci-defaults run again after every sysupgrade. The marker is the

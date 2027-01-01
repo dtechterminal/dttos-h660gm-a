@@ -44,7 +44,8 @@ OpenWrt's instructions (openwrt/openwrt#21326):
 2. Log in to the vendor web page as `superuser` / `Dz$!A!r7`.
 3. Rename the `-tclinux.trx` for your unit to `G_ONU_openwrt.bin`.
 4. Upload it under Maintenance > Firmware Upgrade.
-5. Open `https://192.168.1.1/` and set a password straight away: until then
+5. Open `https://192.168.1.254/` (up to v2027.1.1: 192.168.1.1; an update keeps
+   the address) and set a password straight away: until then
    anyone on the LAN can log in as root.
 
 Have a serial console (115200 8N1) at hand for the first try. A router that
