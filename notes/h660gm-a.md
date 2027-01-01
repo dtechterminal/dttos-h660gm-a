@@ -41,7 +41,8 @@ One build makes both images, in `dist/`. See the README.
 OpenWrt's instructions (openwrt/openwrt#21326):
 
 1. Save the vendor's settings and, if you can, a copy of the flash first.
-2. Log in to the vendor web page as `superuser` / `Dz$!A!r7`.
+2. Log in to the vendor web page with the unit's superuser credentials
+   (not recorded here — see the label or your own notes).
 3. Rename the `-tclinux.trx` for your unit to `G_ONU_openwrt.bin`.
 4. Upload it under Maintenance > Firmware Upgrade.
 5. Open `https://192.168.1.254/` (up to v2027.1.1: 192.168.1.1; an update keeps
